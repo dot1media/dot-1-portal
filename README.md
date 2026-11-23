@@ -1,4 +1,4 @@
-# Dot One Media — Client Portal
+# Dot One Media - Client Portal
 
 The client portal behind **portal.dot1.media**. It replaces the old Acuity and
 Assembly setup with one custom app: clients book sessions, approve quotes, pay
@@ -10,13 +10,13 @@ the Dot One Media suite (shared sign-in, shared conventions).
 
 ## What it does
 
-- **Booking and quotes** — session requests, quotes, and quote PDFs.
-- **Invoices and payments** — invoices with PDF receipts; pluggable payment
+- **Booking and quotes** - session requests, quotes, and quote PDFs.
+- **Invoices and payments** - invoices with PDF receipts; pluggable payment
   provider (Stripe, PayPal, or Square via `PAYMENT_PROVIDER`).
-- **Releases** — model-release and service-agreement e-signing (`pdf-lib`).
-- **Media review and galleries** — in-portal video review and photo galleries on
+- **Releases** - model-release and service-agreement e-signing (`pdf-lib`).
+- **Media review and galleries** - in-portal video review and photo galleries on
   Cloudflare R2, replacing Frame.io and CloudSpot.
-- **Referrals, push, licensing** — referral credits, web-push notifications
+- **Referrals, push, licensing** - referral credits, web-push notifications
   (VAPID), and signed licenses.
 
 ## Stack
@@ -56,9 +56,9 @@ push to `main`.
 | Repository | What it is | Lives at |
 |---|---|---|
 | `dot-1-site` | Dot One Media marketing site (static) | dot1.media |
-| `dot-1-portal` | Client portal — bookings, quotes, invoices, media review | portal.dot1.media |
+| `dot-1-portal` | Client portal - bookings, quotes, invoices, media review | portal.dot1.media |
 | `dot-1-assets` | Equipment and software inventory / lifecycle tracking | assets.dot1.media |
-| `dot-1-editorial` | Discernt newsroom — report, verify, score, publish | editorial.dot1.media |
+| `dot-1-editorial` | Discernt newsroom - report, verify, score, publish | editorial.dot1.media |
 | `dot-1-news` | Discernt app (iOS / Android / web) + Hono/tRPC backend | App Store / Expo |
 | `dot-1-news-site` | Discernt public news website | discernt.dot1.media |
 

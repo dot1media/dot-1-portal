@@ -2,7 +2,7 @@
 
 # Working in this repo
 
-Read `README.md` first — it explains what this app is, its stack, and its
+Read `README.md` first - it explains what this app is, its stack, and its
 environment variables. This is the Dot One Media client portal at portal.dot1.media.
 
 ## Conventions that matter here
